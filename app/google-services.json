@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154980940074",
+    "project_id": "loginngap969",
+    "storage_bucket": "loginngap969.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154980940074:android:93abd56ed1abc7cb098653",
+        "android_client_info": {
+          "package_name": "com.belajar.loginngap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUCDQjGW4Ei3Hfv4QN4XAP2gZrPdMEvHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
